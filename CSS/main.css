@@ -1,0 +1,415 @@
+/* Reset Start */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+html {
+  scroll-behavior: smooth;
+}
+/* Reset End */
+/* Var Start */
+:root {
+  --DarkBlue: hsl(243, 87%, 12%);
+  --DesaturatedBlue: hsl(238, 22%, 44%);
+  --BrightBlue: hsl(224, 93%, 58%);
+  --ModerateCyan: hsl(170, 45%, 43%);
+  --LightGrayishBlue: hsl(240, 75%, 98%);
+  --LightGray: hsl(0, 0%, 75%);
+  --section-padding: 100px;
+}
+/* Var End */
+body {
+  font-family: "Open Sans", sans-serif;
+}
+h1,
+h2,
+h3 {
+  font-family: "Raleway", sans-serif;
+}
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 15px;
+}
+/* Header Start */
+#header {
+  padding: 30px 0;
+}
+#header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#header .container ul.links {
+  display: flex;
+  gap: 50px;
+}
+#header .container ul.links li a {
+  color: black;
+}
+/* Header End */
+/* Landing Start */
+.landing {
+  min-height: calc(100dvh - 109px);
+  display: flex;
+  align-items: center;
+}
+.landing .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+.landing .container .content {
+  margin-top: -150px;
+}
+.landing .container .content h1 {
+  color: var(--DarkBlue);
+  margin-bottom: 25px;
+}
+.landing .container .content p {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--DarkBlue);
+  margin-bottom: 30px;
+  max-width: 80%;
+}
+.landing .container .content form {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+.landing .container .content form input {
+  padding: 10px 20px;
+  width: 300px;
+  outline: none;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  color: var(--DarkBlue);
+}
+.landing .container .content form input::placeholder {
+  font-size: 12px;
+}
+.landing .container .content form .btn {
+  padding: 7px 30px;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  background-color: var(--BrightBlue);
+  color: #fff;
+  transition: 0.3s;
+}
+.landing .container .content form .btn:hover {
+  background-color: var(--DarkBlue);
+}
+.landing .container > img {
+  width: 500px;
+}
+/* Landing End */
+/* Team Start */
+.team {
+  background-color: var(--LightGrayishBlue);
+  padding: var(--section-padding) 0;
+}
+.team .container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+  gap: 7rem;
+}
+.team .container > img {
+  width: 550px;
+  max-width: 100%;
+}
+.team .content h2 {
+  color: var(--DarkBlue);
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+.team .content > p {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--DesaturatedBlue);
+  margin-bottom: 15px;
+}
+.team .content .link {
+  position: relative;
+  color: var(--ModerateCyan);
+}
+.team .content .link i {
+  transform: translateY(1px);
+  margin-left: 5px;
+  margin-bottom: 50px;
+}
+.team .content .link::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 98%;
+  height: 1px;
+  background-color: var(--ModerateCyan);
+}
+.team .content .box {
+  background-color: white;
+  border-radius: 12px;
+  max-width: 400px;
+  padding: 30px;
+  box-shadow: 2px 2px 7px #ddd;
+}
+.team .content .box > img {
+  margin-bottom: 15px;
+}
+.team .content .box > p {
+  font-size: 13px;
+  color: var(--DarkBlue);
+  margin-bottom: 20px;
+}
+.team .content .box .person {
+  display: flex;
+  align-items: center;
+}
+.team .content .box .person img {
+  width: 50px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+/* Team End */
+/* Sign Up Start */
+.sign-up {
+  padding: var(--section-padding) 0;
+  background-color: var(--DesaturatedBlue);
+}
+.sign-up .container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 7rem;
+}
+.sign-up .container .text h2 {
+  color: white;
+  font-size: 35px;
+  margin-bottom: 20px;
+}
+.sign-up .container .text p {
+  color: var(--LightGray);
+}
+.sign-up .container form input {
+  padding: 20px;
+  width: 100%;
+  border-radius: 7px;
+  border: none;
+  outline: none;
+  box-shadow: 2px 2px 5px rgba(0 0 0 / 30%);
+  margin-bottom: 20px;
+}
+.sign-up .container form .btn {
+  background-color: var(--BrightBlue);
+  width: 50%;
+  display: block;
+  padding: 12px 20px;
+  outline: none;
+  border-color: transparent;
+  color: white;
+  box-shadow: 2px 2px 5px rgba(0 0 0 / 30%);
+  transition: 0.1s;
+  border-radius: 7px;
+}
+.sign-up .container form .btn:hover {
+  background-color: var(--DarkBlue);
+}
+/* Sign Up End */
+/* Footer Start */
+.footer {
+  background-color: var(--DarkBlue);
+  padding: calc(var(--section-padding) - 30px) 0
+    calc(var(--section-padding) + 30px);
+}
+.footer * {
+  color: var(--LightGray);
+}
+.footer .container {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 30px;
+}
+.footer .container .col:first-child {
+  margin-right: 0px;
+}
+.footer .container > div.col:not(:first-child),
+.footer .container > ul {
+  transform: translateY(60px);
+}
+.footer .container .col:first-child img {
+  margin-bottom: 30px;
+}
+.footer .container .col:first-child p {
+  margin-bottom: 10px;
+}
+.footer .container .col:first-child p i {
+  color: white;
+  margin-right: 5px;
+}
+.footer .container .col:first-child p span {
+  font-weight: 700;
+}
+.footer .container ul.links li:not(:last-child) {
+  margin-bottom: 12px;
+}
+.footer .container .col:last-child div.links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.footer .container .col:last-child div.links a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 30px;
+  height: 30px;
+  border: 1px solid var(--LightGray);
+  border-radius: 50%;
+  padding: 20px;
+}
+/* Footer End */
+/* Responsive */
+/* Mobile */
+@media (max-width: 768px) {
+  .container {
+    max-width: 700px;
+    margin: auto;
+  }
+  #header .container {
+    flex-direction: column;
+    row-gap: 30px;
+  }
+  #header .container > img {
+    width: 120px;
+  }
+  #header .container ul.links li a {
+    font-size: 14px;
+  }
+  .landing {
+    min-height: calc(100dvh - 147.01px);
+  }
+  .landing .container .content {
+    margin: 0 auto 0;
+    text-align: center;
+  }
+  .landing .container .content h1 {
+    font-size: 25px;
+    max-width: 500px;
+    margin: 0 auto 30px;
+  }
+  .landing .container .content p {
+    margin: 0 auto 50px;
+  }
+  .landing .container .content form {
+    flex-direction: column;
+  }
+  .landing .container > img {
+    display: none;
+  }
+  .team .container {
+    grid-template-columns: 1fr;
+  }
+  .team .content {
+    text-align: center;
+  }
+  .team .content h2 {
+    font-size: 25px;
+    margin-bottom: 40px;
+  }
+  .team .content > p {
+    font-size: 12px;
+    margin-bottom: 30px;
+  }
+  .team .content .link {
+    font-size: 13px;
+  }
+  .team .content .box {
+    margin: 0 auto ;
+    text-align: left;
+  }
+  .team .container > img {
+    display: none;
+  }
+  .sign-up .container {
+    grid-template-columns: 1fr;
+  }
+  .sign-up .container .text h2 {
+    font-size: 30px;
+  }
+  .sign-up .container .text p {
+    font-size: 13px;
+  }
+  .sign-up .container form input {
+    max-width: 500px;
+  }
+  .sign-up .container form .btn {
+    max-width: 200px;
+    font-size: 12px;
+  }
+  .footer {
+    padding-bottom: var(--section-padding);
+  }
+  .footer .container {
+    grid-template-columns: 1fr;
+    row-gap: 50px;
+  }
+  .footer .container > div.col:not(:first-child),
+  .footer .container > ul {
+    transform: translateY(0);
+  }
+}
+@media (min-width: 769px) and (max-width: 992px) {
+  .container {
+    max-width: 800px;
+  }
+  #header .container > img {
+    width: 150px;
+  }
+  .landing {
+    min-height: calc(100dvh - 104.28px);
+  }
+  .landing .container .content {
+    margin: 0 auto 0;
+    text-align: center;
+  }
+  .landing .container .content h1 {
+    margin: 0 auto 30px;
+  }
+  .landing .container .content p {
+    margin: 0 auto 50px;
+  }
+  .landing .container .content form {
+    justify-content: center;
+  }
+  .landing .container > img {
+    display: none;
+  }
+  .team .container > img {
+    display: none;
+  }
+  .sign-up .container {
+    grid-template-columns: 1fr;
+  }
+  .sign-up .container form .btn {
+    max-width: 300px;
+  }
+  .footer .container {
+    grid-template-columns: 1fr 1fr;
+  }
+  .footer .container > div.col:not(:first-child),
+  .footer .container > ul {
+    transform: translateY(60px);
+  }
+}
+@media (min-width: 993px) and (max-width: 1200px) {
+  .container {
+    max-width: 990px;
+  }
+  .team .container > img {
+    width: 450px;
+  }
+}
